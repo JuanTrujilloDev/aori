@@ -1,0 +1,20 @@
+[project]
+name = "aori"
+version = "0.0.2"
+description = "An async-first Python web framework. Pre-alpha."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Juan Trujillo", email = "juantrujillo.dev@gmail.com" }]
+requires-python = ">=3.12"
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Programming Language :: Python :: 3",
+    "Framework :: AsyncIO",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aori"]
